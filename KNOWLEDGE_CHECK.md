@@ -14,4 +14,4 @@ Name the Lambda function from your screenshot. Why did Chalice create this funct
 
 **Your answer:**
 
-...
+The Lambda function that answers the API requests is book-analyzer-dev. Chalice created a separate function because book-analyzer-dev-analyze_new_book is triggered by S3 object creation events from Lab 07, while the API endpoints are triggered by HTTP requests from API Gateway. The new function handles all of the @app.route API routes.
